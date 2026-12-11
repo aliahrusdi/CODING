@@ -1,0 +1,3 @@
+The count in page_counts.txt is 6
+The totalPages in page_counts.txt is 70
+The average in page_counts.txt is 11.67
