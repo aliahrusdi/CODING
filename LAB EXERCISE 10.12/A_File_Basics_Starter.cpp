@@ -18,31 +18,21 @@ int main()
     // Open page_counts.txt for input and check is_open().
     inFile.open("page_counts.txt", ios::in);
 
-    if (inFile.is_open())
+    if (!inFile.is_open())
     {
-        cout << "FILE FOUND";
-    }
-
-    // On failure, display an error and return 1 BEFORE opening an output file.
-    else
-    {
-        cout << "FILE NOT FOUND";
+        // On failure, display an error and return 1 BEFORE opening an output file.
+        cout << "Error: Can't open page_counts.txt file" << endl;
         return 1;
     }
     
     // Open page_summary.txt for output and check is_open().
     outFile.open("page_summary.txt", ios::out);
 
-    if (outFile.is_open())
+    if (!inFile.is_open())
     {
-        cout << "FILE FOUND";
-    }
-
-    // On failure, close the input and stop with an error message.
-    else
-    {
-        outFile.close();
-        cout << "FILE NOT FOUND";
+        // On failure, close the input and stop with an error message.
+        cout << "Error: Can't open page_summary.txt file" << endl;
+        return 1;
     }
 
     int pages = 0;
@@ -103,8 +93,6 @@ int main()
         outFile << "The average in page_counts.txt is N/A" << endl;
     }
     
-    
-
     // Close both streams explicitly after finishing.
     inFile.close();
     outFile.close();

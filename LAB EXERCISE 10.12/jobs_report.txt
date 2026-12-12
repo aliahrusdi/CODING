@@ -1,0 +1,17 @@
+CAMPUS PRINT JOB BILLING REPORT
+========================================================================================
+Job ID  Customer Name            Pages  Rate(RM)   Fee(RM)
+----------------------------------------------------------------------------------------
+J001    Aina Rahman                 12      0.20      2.40
+J002    Haris Azmi                  40      0.15      6.00
+J003    Mei Lin                      5      0.50      2.50
+J004    Nur Iman                    25      0.20      5.00
+J005    Ravi Kumar                  10      0.30      3.00
+J006    Siti Zahra                  30      0.10      3.00
+----------------------------------------------------------------------------------------
+Number of jobs                    : 6
+Total pages                       : 122
+Total fees                        : RM 21.90
+Average fee                       : RM 3.65
+Jobs with fee >= RM5.00           : 2
+Highest fee job                   : J002 • Haris Azmi • RM 6.00
